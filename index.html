@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SELAMAT ULANG TAHUN IBU DR. ELEONORA AGUSTINE, M.T</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0 20px;
+      background-image: url('https://i.pinimg.com/474x/50/22/29/502229bbe8b48a489866410706048398.jpg');
+      background-size: 150px 150px;
+      background-repeat: repeat;
+      background-position: center;
+      background-attachment: fixed;
+      margin: 0;
+      padding: 0 20px;
+      color: #333;
+    }
+
+    h1 {
+      color: #FF1493;
+      margin-top: 30px;
+      font-size: 2em;
+      text-shadow: 1px 1px 3px white;
+    }
+
+    .message {
+      font-size: 1.1em;
+      margin: 20px auto;
+      line-height: 1.7;
+      max-width: 800px;
+      background-color: rgba(255, 240, 245, 0.95);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .image-container {
+      margin: 30px auto;
+      max-width: 500px;
+    }
+
+    .slideshow {
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .heart {
+      position: fixed;
+      font-size: 30px;
+      animation: fly 2s linear;
+      pointer-events: none;
+    }
+
+    @keyframes fly {
+      0% {
+        bottom: 0;
+        opacity: 1;
+        transform: translateY(0);
+      }
+      100% {
+        bottom: 100%;
+        opacity: 0;
+        transform: translateY(-300px);
+      }
+    }
+
+    button {
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 30px 0;
+    }
+
+    button:hover {
+      background-color: #ff1493;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>YAUMUL MILAD, BARAKALLAH FII UMRIK IBUU DR. ELEONORA AGUSTINE, M.T 🥳🎉🪅 🎈🪄🎊</h1>
+
+  <div class="message">
+    <p>Selamat ulang tahun Ibuu! <br><br>
+    Fina doakan ibuu agar selalu diberkahi dengan kesehatan, kebahagiaan, dan keselamatan, diberi rezeki yang melimpah, diberi umur yang berkah dan sukses dunia dan akhirat, dilancarkan segala urusannya, dan diperbanyak serta di ACC untuk dana penelitian serta projeknya aamiin YRA 🤲🏻.<br><br>
+    Semoga Allah senantiasa melindungi Ibuu dan sekeluarga dimanapun berada ya buu, aamiin YRA 🤲🏻<br><br>
+    <b>Terima kasih telah menjadi guru yang sabar, menuntunku dengan cahaya ilmu meski langkah Fina sering goyah 🥺</b><br>
+    <b>Bimbinganmu adalah kekuatan yang menuntunku untuk terus belajar dan tumbuh menjadi lebih baik. InshaAllah dan Bismillah 😊💕</b><br><br>
+    Doa terbaik selalu dari fina untuk ibuu 🤲<br>
+    Yang pasti doa fina untuk ibu adalah Ibu sehat selalu dan panjang umur aamiin YRA 🤲🏻<br><br>
+    SEKALI LAGI, SELAMAT TANGGAL 1 AGUSTUS IBU ELEONORA 🥳🎉💗<br><br>
+    <strong>From: Fina Nurfaradila (FaRaD) 😆🙏🏻</strong>
+    </p>
+  </div>
+
+  <div class="image-container">
+    <img id="slide" class="slideshow" src="1.jpg" alt="Slideshow" />
+  </div>
+
+  <audio autoplay loop>
+    <source src="01_Brithday.mp3" type="audio/mpeg" />
+    Browser tidak mendukung audio.
+  </audio>
+
+  <button onclick="showHearts()">💖 Kirim Peluk Virtual</button>
+  <div id="hearts"></div>
+
+  <script>
+    const images = ["1.jpg", "12.png", "2.jpg", "12b.png", "3.jpg", "12e.png", "4.jpg", "12f.png", "5.jpg","12g.png","6.jpg","12h.png", "7.jpg","12i.png","8.jpg", "12b.png","9.jpg", "12e.png", "10.jpg", "12f.png","11.jpg","13.jpg"];
+    let current = 0;
+    setInterval(() => {
+      current = (current + 1) % images.length;
+      document.getElementById("slide").src = images[current];
+    }, 3000);
+
+    function showHearts() {
+      const heartsContainer = document.getElementById('hearts');
+      for (let i = 0; i < 25; i++) {
+        const heart = document.createElement('div');
+        heart.className = 'heart';
+        heart.style.left = Math.random() * 100 + '%';
+        heart.style.animationDelay = (Math.random() * 1.5) + 's';
+        heart.innerText = '💖';
+        heartsContainer.appendChild(heart);
+        setTimeout(() => heart.remove(), 2000);
+      }
+    }
+  </script>
+
+</body>
+</html>
